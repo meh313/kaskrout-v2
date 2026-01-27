@@ -35,6 +35,45 @@ Kaskrout v2 is a simple, efficient, and responsive ERP system designed for manag
 
 Follow these steps to set up and run the Kaskrout v2 application locally.
 
+## Docker (Recommended)
+
+This setup runs 4 containers:
+- **db** (MySQL)
+- **phpMyAdmin**
+- **backend** (Express + Prisma)
+- **frontend** (React/Vite)
+
+### 1) Create your `.env`
+Copy [env.example](env.example) to `.env` and adjust values if needed.
+
+### 2) Development (hot reload)
+Run from repo root:
+
+```bash
+docker compose -f docker-compose.dev.yml up --build
+```
+
+Open:
+- Frontend: http://localhost:3000
+- Backend: http://localhost:5000/api
+- phpMyAdmin: http://localhost:8081
+
+### 3) Production (optimized build)
+Run from repo root:
+
+```bash
+docker compose up --build
+```
+
+Open:
+- Frontend: http://localhost:3000
+- Backend: http://localhost:5000/api
+- phpMyAdmin: http://localhost:8081
+
+### Notes
+- The backend auto-runs `prisma generate` and `prisma db push` on container start.
+- The database starts empty (fresh data). Use [backend/test/seed-data.http](backend/test/seed-data.http) to seed.
+
 ### Prerequisites
 
 -   Node.js (LTS version recommended)

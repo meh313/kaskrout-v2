@@ -9,6 +9,37 @@ Content-Type: application/json
 
 ###
 
+POST https://kaskrout-v2.onrender.com/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "admin",
+  "password": "123456",
+  "role": "admin"
+}
+
+###
+
+POST https://kaskrout-v2.onrender.com/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Yassine",
+  "password": "123456",
+  "role": "user"
+}
+
+###
+POST https://kaskrout-v2.onrender.com/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Hichem",
+  "password": "123456",
+  "role": "vip"
+}
+###
+
 POST http://localhost:5000/api/auth/login
 Content-Type: application/json
 
