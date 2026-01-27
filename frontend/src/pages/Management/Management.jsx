@@ -282,6 +282,7 @@ const Management = () => {
                   <td>
                     <input
                       type="number"
+                      step="0.01"
                       value={newUsage.startCount}
                       onChange={(e) => setNewUsage({ ...newUsage, startCount: e.target.value })}
                       disabled={addingUsage || loading}
@@ -290,6 +291,7 @@ const Management = () => {
                   <td>
                     <input
                       type="number"
+                      step="0.01"
                       value={newUsage.endCount}
                       onChange={(e) => setNewUsage({ ...newUsage, endCount: e.target.value })}
                       disabled={addingUsage || loading}
@@ -311,6 +313,7 @@ const Management = () => {
                       <td>
                         <input
                           type="number"
+                          step="0.01"
                           value={u.startCount}
                           onChange={(e) => setUsages(usages.map((x) => x.id === u.id ? { ...x, startCount: e.target.value } : x))}
                           disabled={savingUsageId === u.id || loading}
@@ -319,6 +322,7 @@ const Management = () => {
                       <td>
                         <input
                           type="number"
+                          step="0.01"
                           value={u.endCount}
                           onChange={(e) => setUsages(usages.map((x) => x.id === u.id ? { ...x, endCount: e.target.value } : x))}
                           disabled={savingUsageId === u.id || loading}
